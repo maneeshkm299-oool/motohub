@@ -4,7 +4,7 @@
   <head>
     <meta charset="UTF-8">
     <title>Untitled</title>
-    <link rel="stylesheet" href="./style.css">
+    
 
   </head>
     
@@ -14,84 +14,260 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moto Hub | Two-Wheeler Service</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Moto Hub Automotive | Premium Service</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-red: #ff3131;
+            --dark-bg: #0f0f0f;
+            --card-bg: #1a1a1a;
+            --text-grey: #b0b0b0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark-bg);
+            color: #fff;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--primary-red);
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            color: var(--primary-red);
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 30px; }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        nav ul li a:hover { color: var(--primary-red); }
+
+        /* Hero Section */
+        #home {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&q=80&w=1500');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        #home h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 20px rgba(255, 49, 49, 0.6);
+        }
+
+        .insta-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: linear-gradient(45deg, #f09433, #e3165b, #bc1888);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        .insta-btn:hover { transform: scale(1.1); }
+
+        /* Section Styling */
+        section { padding: 100px 10%; }
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+            color: var(--primary-red);
+        }
+
+        /* About Card */
+        .about-content {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            border-left: 5px solid var(--primary-red);
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Booking Form */
+        .booking-container {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 30px;
+            max-width: 600px;
+            margin: 0 auto;
+            border: 1px solid #333;
+        }
+
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; color: var(--text-gray); }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            background: #2a2a2a;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        input:focus { border-color: var(--primary-red); }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary-red);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .submit-btn:hover { background: #cc0000; box-shadow: 0 0 15px var(--primary-red); }
+
+        /* Map Section */
+        .map-wrapper {
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid #333;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #000;
+            color: var(--text-gray);
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            #home h1 { font-size: 2.5rem; }
+            nav ul { display: none; } /* Simplified for mobile */
+        }
+    </style>
 </head>
 <body>
 
-   <header>
+    <nav>
         <div class="logo">MOTO HUB</div>
-        <div class="shop-meta">
-            <span>📍 ATHOOR, RAMAKUNJA  </span>| <span>📞 +91 85499 07380</span>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+          <li><a href="#booking">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>MOTO HUB</h1>
+        <p style="letter-spacing: 5px; color: var(--text-gray);">PRECISION. SPEED. POWER.</p>
+        <a href=https://www.instagram.com/_moto_hub_12?igsh=MTRoZm9pMzc0OWxzZQ== target="_blank" class="insta-btn">Connect on Instagram</a>
+    </section>
+
+    <section id="about">
+        <h2>Who We Are</h2>
+        <div class="about-content">
+            <p>Moto Hub Automotive is not just a garage; it's a sanctuary for your two-wheeler. We bring high-performance tuning, professional tyre care, and deep maintenance services to every rider. Our expert technicians treat every bike like their own.</p>
         </div>
-    </header> 
-   
-  
-  <section class="shop-details">
-    <div class="info-box">
-        <h3>Contact Owner</h3>
-        <p><strong>Owner:</strong> Mr.Avinash.h.s.</p>
-        <p><strong>Phone:</strong> +91 85499 07380</p>
-        <p><strong>Address:</strong> Athoor,kadaba t q .</p>
+    </section>
 
-        <div class="instagram-container">
-            <a href="https://www.instagram.com/_moto_hub_12?igsh=MTRoZm9pMzc0OWxzZQ== target="_blank" class="insta-badge">
-                <span class="insta-icon">📸</span> 
-                <span class="handle">@motohub_official</span>
-            </a>
-        </div>
-    </div>
-</section>
-
-    <main class="container">
-        <section class="booking-card">
-            <h2>Book Your Service</h2>
-            <p class="subtitle">Enter your details below to schedule a maintenance slot.</p>
-            
-            <form id="serviceForm">
+    <section id="booking">
+        <h2>Reserve A Slot</h2>
+        <div class="booking-container" id="form-box">
+            <form id="serviceForm" action="https://formspree.io/f/xwvpolkk" method="POST">
                 <div class="form-group">
-                    <label for="fullname">Owner Name</label>
-                    <input type="text" id="fullname" name="fullname" placeholder="krishna k r" required>
+                    <label>Owner Name</label>
+                    <input type="text" name="name" id="ownerName" placeholder="Enter full name" required>
                 </div>
-
                 <div class="form-group">
-                    <label for="bike-no">Two-Wheeler Number</label>
-                    <input type="text" id="bike-no" name="bike-no" placeholder="e.g. KA 21 MB 1234" required>
+                    <label>Mobile Number</label>
+                    <input type="tel" name="phone" id="mobile" placeholder="+91 XXXXX XXXXX" required>
                 </div>
-
                 <div class="form-group">
-                    <label for="phone">Contact Number</label>
-                    <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                    <label>Vehicle Number</label>
+                    <input type="text" name="vehicle" id="vehicle" placeholder="e.g. MH 12 AB 1234" required>
                 </div>
-
                 <div class="form-group">
-                    <label for="service-type">Type of Service</label>
-                    <select id="service-type" name="service-type" required>
-                        <option value="" disabled selected>Select a service</option>
-                        <option value="general">General Service</option>
-                        <option value="engine">Engine Tuning</option>
-                        <option value="brakes">Brakes & Suspension</option>
-                        <option value="tyre">tyre service</option>
-                      <option value="accidently">accidentle service</option>
+                    <label>Service Type</label>
+                    <select name="service" id="serviceType" required>
+                        <option value="Full Service">Full Service</option>
+                        <option value="Tyre Service">Tyre Service</option>
+                        <option value=" Modification">modification</option>
+                        <option value="Accidentle service">Accidentle Service</option>
+                        <option value="Engine Service">Engine Service</option>
+                      
+                      
                     </select>
                 </div>
-
-                <button type="submit" class="btn-submit">Confirm Booking</button>
+                <button type="submit" class="submit-btn">CONFIRM BOOKING</button>
             </form>
-        </section>
-    </main>
+        </div>
+
+        <div id="successMessage" style="display: none; text-align: center; background: var(--card-bg); padding: 50px; border-radius: 20px; border: 1px solid var(--primary-red);">
+            <h2 style="color: #4CAF50;">DONE!!!!</h2>
+            <p id="detailsDisplay" style="margin-bottom: 20px;"></p>
+            <button onclick="location.reload()" style="background:none; border: 1px solid white; color: white; padding: 10px 20px; cursor: pointer;">Book Another</button>
+        </div>
+    </section>
+
+    
 
     <footer>
-        <p>&copy; 2025 Moto Hub Garage | Expert Care for Every Ride </p>
+        <p>&copy; 2025 MOTO HUB AUTOMOTIVE. HIGH PERFORMANCE SERVICE.</p>
     </footer>
-    <script src="script.js"></script>
-</body>
 
-  
+    <script>
+        document.getElementById('serviceForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('ownerName').value;
+            const service = document.getElementById('serviceType').value;
+            
+            // Logic to send data would go here (Fetch)
+            document.getElementById('form-box').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+            document.getElementById('detailsDisplay').innerText = Thank you ${name}! Your ${service} request has been received.;
+        });
+    </script>
 </body>
 </html>
-    <script  src="./script.js"></script>
-
+    
   </body>
   
 </html>
